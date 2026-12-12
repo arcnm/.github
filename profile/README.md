@@ -1,6 +1,6 @@
 # ARCNM
 
-**Know what any part should cost — and why.**
+**Know what any part costs — and why.**
 
 Manufacturing cost calculation from CAD and drawings. Send a STEP file and a
 drawing; get back the process, the machines, the cycle times and the unit cost
