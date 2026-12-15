@@ -39,8 +39,9 @@ Listed in the [MCP Registry](https://registry.modelcontextprotocol.io) as
 **No account? Pay per call.** An agent pays EUR 0.89 per calculation, VAT
 included, inside the MCP call (x402, USDC on Base) at
 `https://api.arcnm.io/mcp-server/pay/mcp`. On the same server,
-`search_suppliers` finds shops for EUR 0.09 a search and `match_suppliers` for
-EUR 0.19 a part, EUR 0.49 with a drawing that has a text layer. The price check
+`search_suppliers` finds shops from EUR 0.09 (up to 2 shops, EUR 0.02 for each
+further one) and `match_suppliers` from EUR 0.19 a part, EUR 0.49 with a
+drawing that has a text layer (up to 3 shops). The price check
 is free and a failed calculation is never charged · [pay-per-call guide](https://arcnm.io/docs/pay-per-call).
 
 ---
